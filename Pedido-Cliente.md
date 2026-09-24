@@ -7,3 +7,5 @@ Para tal, o NEEI gostaria de obter um orçamento para o desenvolvimento um siste
 O software deve ainda permitir a consulta dos resultados de cada torneio, em tempo real e após cada torneio.
 
 [Lista de Utilizadores](https://github.com/Andre2Garcia/Aula1/wiki/Lista-de-Utilizadores)
+
+[Lista de Funcionalidades](https://github.com/Andre2Garcia/Aula1/wiki/Lista-de-Funcionalidades)
