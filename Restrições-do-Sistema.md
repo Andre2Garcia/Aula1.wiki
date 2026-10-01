@@ -26,14 +26,4 @@
 > Utilizadores jogadores: Conta Criada -> Email Validado -> Inscrição Pendente -> Inscrição Aprovada pelo Admin
 > Utilizadores plateia: Conta Criada -> Email Validado
 > Utilizadores admin: Conta Criada -> Email Validado -> Acesso total 
-
-### Conta admin
-
-> Permissão para adicionar, alterar e eliminar **_conteudo não obrigatório_**, nas tabelas de informação
- 
-## Restrições externas
-
-### Classificações estrita de dados 
-
-> Cada dado tem de ser obrigatoriamente ou publico ou privado
  
