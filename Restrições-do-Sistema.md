@@ -26,4 +26,6 @@
 > Utilizadores jogadores: Conta Criada -> Email Validado -> Inscrição Pendente -> Inscrição Aprovada pelo Admin
 > Utilizadores plateia: Conta Criada -> Email Validado
 > Utilizadores admin: Conta Criada -> Email Validado -> Acesso total 
+
+[Voltar](https://github.com/Andre2Garcia/Aula1/wiki/Pedido-Cliente)
  
