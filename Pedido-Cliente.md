@@ -9,3 +9,5 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 [Lista de Utilizadores](https://github.com/Andre2Garcia/Aula1/wiki/Lista-de-Utilizadores)
 
 [Lista de Funcionalidades](https://github.com/Andre2Garcia/Aula1/wiki/Lista-de-Funcionalidades)
+
+[Restrições do Sistema](https://github.com/Andre2Garcia/Aula1/wiki/Restrições-do-Sistema)
